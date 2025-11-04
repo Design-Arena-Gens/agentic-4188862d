@@ -1,0 +1,5 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+a { color: #7cc7ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+input, button { font: inherit; }
